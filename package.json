@@ -1,0 +1,55 @@
+{
+  "name": "vitesse-solid",
+  "type": "module",
+  "packageManager": "pnpm@7.33.6",
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "dev": "vite --host --port 3333",
+    "clean": "rimraf .solid .vercel .netlify netlify dist",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:e2e": "cypress open",
+    "test:unit": "vitest",
+    "lint": "eslint . --ext .ts,.tsx,.md,.mdx",
+    "lint:fix": "eslint . --fix --ext .ts,.tsx,.md,.mdx",
+    "typecheck": "tsc --noEmit --skipLibCheck"
+  },
+  "dependencies": {
+    "@solid-primitives/media": "^2.2.5",
+    "@solid-primitives/storage": "^2.1.1",
+    "clsx": "^1.2.1",
+    "solid-js": "^1.8.7"
+  },
+  "devDependencies": {
+    "@antfu/ni": "^0.21.12",
+    "@iconify-json/carbon": "^1.1.24",
+    "@solidjs/meta": "^0.29.1",
+    "@solidjs/router": "^0.8.3",
+    "@solidjs/testing-library": "^0.8.4",
+    "@testing-library/jest-dom": "^6.1.5",
+    "@types/testing-library__jest-dom": "^6.0.0",
+    "@unocss/reset": "^0.58.0",
+    "@xbmlz/eslint-config-prettier": "^0.1.17",
+    "@xbmlz/eslint-config-solid": "^0.1.17",
+    "critters": "^0.0.20",
+    "cross-env": "^7.0.3",
+    "cypress": "^13.6.1",
+    "eslint": "^8.55.0",
+    "jsdom": "^20.0.3",
+    "pnpm": "^7.33.6",
+    "rehype-pretty-code": "^0.5.1",
+    "remark-gfm": "^3.0.1",
+    "shiki": "^0.11.1",
+    "typescript": "^4.9.5",
+    "undici": "^5.28.2",
+    "unocss": "^0.58.0",
+    "unplugin-auto-import": "^0.17.2",
+    "vite": "^5.0.6",
+    "vite-plugin-pwa": "^0.17.4",
+    "vite-plugin-solid": "^2.11.10",
+    "vite-plugin-solid-markdown": "^0.0.6",
+    "vitest": "^1.0.1"
+  }
+}
